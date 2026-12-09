@@ -3,9 +3,13 @@
     <type fullname="DoubledSizePageScript" preserve="all" />
     <type fullname="PageAudioData" preserve="all" />
     <type fullname="PageNumberContainer" preserve="all" />
+    <type fullname="RatPage10_11Anim" preserve="all" />
+    <type fullname="RatPage12_13Anim" preserve="all" />
     <type fullname="RatPage1Anim" preserve="all" />
     <type fullname="RatPage2_3Anim" preserve="all" />
     <type fullname="RatPage4_5Anim" preserve="all" />
+    <type fullname="RatPage6_7Anim" preserve="all" />
+    <type fullname="RatPage8_9Anim" preserve="all" />
     <type fullname="RatPageAventileAnim" preserve="all" />
     <type fullname="PageAudioData/PageAudio" preserve="nothing" serialized="true" />
   </assembly>
