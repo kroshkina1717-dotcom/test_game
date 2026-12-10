@@ -1,6 +1,5 @@
 function resizeCanvas() {
-    var canvas = document.getElementById('unity-canvas');
-      
+    var canvas = document.getElementById('unity-canvas');    
     canvas.style.width = window.innerWidth + 'px';
     canvas.style.height = window.innerHeight + 'px';
   }
