@@ -1,19 +1,7 @@
 function resizeCanvas() {
     var canvas = document.getElementById('unity-canvas');
-    var windowWidth = window.innerWidth;
-    var windowHeight = window.innerHeight;
-    var targetRatio = 8 / 7;
-  
-    var newWidth = windowWidth;
-    var newHeight = newWidth / targetRatio;
-  
-    if (newHeight > windowHeight) {
-      newHeight = windowHeight;
-      newWidth = newHeight * targetRatio;
-    }
-  
-    canvas.style.width = newWidth + 'px';
-    canvas.style.height = newHeight + 'px';
+    canvas.style.width = window.innerWidth + 'px';
+    canvas.style.height = window.innerHeight + 'px';
   }
   
   window.addEventListener('load', function () {
